@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "komponentlerKiCAD")(type "KiCad")(uri "${KIPRJMOD}/komponentlerKiCAD.pretty")(options "")(descr "Group Interleave custom footprints"))
+)

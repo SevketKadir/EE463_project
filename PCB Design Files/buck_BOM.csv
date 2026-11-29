@@ -1,0 +1,42 @@
+Ref,Qty,Value,Footprint,Manufacturer / MPN,Supplier,Stock (29.11.2026),Note
+U1,1,LTC3890-1 controller,SSOP-28,Analog Devices LTC3890IGN-1#PBF,Mouser,254,Mouser will stop carrying it; order early
+"L1,L2",2,"33uH, Isat 18.7A, DCR 20mOhm",komponentlerKiCAD:IND_SRP1510CA-330M,Bourns SRP1510CA-330M,Mouser,"1,009",
+Q1-Q4,4,IRL540N 100V logic-level N-MOSFET,TO-220-3_Vertical,Infineon IRL540NPBF,Ozdisan,"4,960",
+"DB1,DB2",2,Schottky 100V 1A (bootstrap),D_SOD-123F,MCC SMD110PL-TP,Mouser,"53,532",
+"D3,D4",2,Schottky 100V 3A,D_SMB,Hottech SS310-DO214AA-HT,Ozdisan,"7,160",
+"D5,D6",2,Schottky 40V 1A (gate turn-off),D_SMA,Panjit SS14_R1_00001,Ozdisan,"50,271",
+C1-C4,4,4.7uF 100V X7S,C_1210,Taiyo Yuden HMK325C7475KN-TE,Mouser,"248,704",replaces TDK C3225X7S2A475K200AB (0 stock)
+C5,1,"100uF 63V low-ESR, D10 x 12 mm, 5 mm pitch",CP_Radial_D10.0mm_P5.00mm,Panasonic EEU-FR1J101,Mouser,"5,041",
+C6-C9,4,22uF 25V X7R,C_1210,Samsung CL32B226KAJNNNE,Ozdisan,"544,844",
+C10,1,"470uF 25V low-ESR, D10 x 12 mm, 5 mm pitch",CP_Radial_D10.0mm_P5.00mm,Panasonic EEU-FR1E471,Mouser,"6,890",
+C11,1,1uF 100V X7R,C_1206,KEMET C1206C105K1RACTU,Mouser,"29,378",replaces Samsung CL31B105KCHNNNE (0 stock)
+C12,1,10uF 25V X7S,C_0805,Murata GRT21BC71E106KE13L,Ozdisan,296,
+C13,1,1uF 25V X7R,C_0805,Samsung CL21B105KAFNNNE,Ozdisan,257,"bottom side, under U1"
+"CB1,CB2",2,0.47uF 25V X7R,C_0805,Samsung CL21B474KAFNNNE,Ozdisan,"22,858",
+CC1,1,22pF C0G,C_0603,MCF03JTN500220,Ozdisan,"1,345",
+CC2,1,47pF C0G,C_0603,Samsung CL10C470JB81PNC,Ozdisan,"37,690",
+CC3,1,2.2nF X7R,C_0603,Samsung CL10B222KB8NNNC,Ozdisan,"330,632",
+CSS1,1,22nF X7R,C_0805,Samsung CL21B223KBANNNC,Ozdisan,"574,576",
+"CF1,CF2",2,1nF 50V X7R,C_0603,1nF 50V X7R 0603,Direnc.net,in stock,
+"RS1,RS2",2,10mOhm 1% 1W,R_2512,Yageo PF2512FKF070R01L,Ozdisan,103,
+RA1,1,10k 0.1% 25ppm,R_0603,Susumu RG1608P-103-B-T5,Mouser,"42,069",replaces Yageo RT0603BRD0710KL (0 stock)
+RB1,1,140k 0.1% 25ppm,R_0603,Susumu RG1608P-1403-B-T5,Mouser,"12,819",replaces Yageo RT0603BRD07140KL (0 stock)
+RFREQ1,1,28.0k 1% (~130 kHz),R_0603,Yageo RC0603FR-0728KL,Mouser,"653,275",
+RU1,1,100k 1%,R_0603,UniOhm 0603WAF1003T5E,Ozdisan,300,MOQ 100
+RU2,1,7.5k 1%,R_0603,Yageo RC0603FR-077K5L,Mouser,"594,812",
+RC1,1,10k,R_0603,10K 0603,Direnc.net,in stock,
+"RF1,RF3",2,100R,R_0603,100R 0603,Direnc.net,in stock,
+"RGS1-RGS4,RPG1",5,10k,R_0805,10K 0805 (100 pcs pack),Direnc.net,in stock,
+"RF2,RF4,RG2,RG4",4,0R,R_0805,0R 0805 (100 pcs pack),Direnc.net,in stock,
+"RG1,RG3",2,4.7R,R_0805,4.7R 0805 (100 pcs pack),Direnc.net,in stock,
+F1,1,5x20 PCB fuse holder + 10A fuse,Schurter 0031.8201 footprint,PCB fuse holder 20 mm (T9662) + 10A 5x20 glass fuse,Direnc.net,in stock,check pin pitch vs footprint before soldering
+"J1,J2",2,2-pin screw terminal 5.08 mm,MKDS 5.08,2 pin 5.08 mm green terminal,Direnc.net,in stock,
+D7,1,LED green (12 V output indicator),LED_0805_2012Metric,0805 SMD LED green (Everlight/Honglitronic),Direnc.net,in stock,~2 mA from VOUT via R1
+R1,1,4.7k,R_0805,4.7K 805 1/8W (100 pcs pack),Direnc.net,in stock,LED series resistor
+"TP1,TP3,TP4,TP5",4,Test point loop,TestPoint_Loop_D2.50mm_Drill1.0mm,"Keystone 5001 (miniature, 1.0 mm hole) or tinned wire loop",Local,-,TP2/TP6 are bare SMD pads (no part)
+H1-H4,4,Mounting hole 3.5 mm NPTH,MountingHole_3.5mm,M3 screw + standoff,-,-,board-only
+"CSN1,CSN2",2,1nF 100V X7R,C_0805,Samsung CL21B102KC6WPNC,Ozdisan,-,DNP (not fitted)
+"RSN1,RSN2",2,2.2R,R_1206,2.2R 1206,Direnc.net,-,DNP (not fitted)
+CGS2,1,1nF 50V X7R,C_0805,-,-,-,DNP (not fitted)
+CGS4,1,1nF 50V X7R,C_0603,-,-,-,DNP (not fitted)
+"HS (Q1,Q3)",2,TO-220 heatsink ~20 C/W (vertical),off-board,Aavid 577202B00000G or equivalent,-,backorder at Mouser,"mechanical, not on PCB; choose an in-stock equivalent"
